@@ -40,8 +40,6 @@ If you're unsure where the issue belongs, [open it here](https://github.com/plai
 
 Open an issue to discuss the problem before submitting a PR. Small documentation fixes, typos, and broken links don't require an issue.
 
-Using a coding agent to contribute is welcome. However, you're responsible for understanding and verifying the changes you submit.
-
 Using an agent is fine. You're still the author:
 
 - **Start with a real problem.** Fix bugs you've encountered while using the stack, rather than asking an agent to search the source code for potential issues.
