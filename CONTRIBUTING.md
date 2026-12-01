@@ -25,6 +25,8 @@ For bugs, include:
 
 For feature requests, describe the problem you're trying to solve and why the proposed change would be useful.
 
+A security problem is not an issue: report it privately, as [SECURITY.md](https://github.com/plainlang/regenerative-software/blob/main/SECURITY.md) says.
+
 ## Where to report an issue
 
 The regenerative software stack consists of several open-source projects. Report the issue in the repository responsible for the affected component:
