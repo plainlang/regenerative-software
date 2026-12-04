@@ -45,7 +45,7 @@ Open an issue to discuss the problem before submitting a PR. Small documentation
 Using an agent is fine. You're still the author:
 
 - **Start with a real problem.** Fix bugs you've encountered while using the stack, rather than asking an agent to search the source code for potential issues.
-- **Show that it works.** Describe how you verified the fix, e.g. by regenerating the `.plain` file from the issue.
+- **Show that it works.** Describe how you verified the fix, e.g. by regenerating the code from the `.plain` file in the issue.
 - **One problem per PR.** Cleanups and refactors go in separate PRs.
 - **Understand the change.** Be ready to explain what it does and what else it touches.
 - **Link the issue.** Reference the issue your PR addresses and briefly describe what changed.
