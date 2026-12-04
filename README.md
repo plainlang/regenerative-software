@@ -37,8 +37,8 @@ Supports *Claude Code*, *Codex*, *GitHub Copilot*, *OpenCode* and *ForgeCode*. O
 Installed into your agent:
 
 - **[plain-forge](https://github.com/plainlang/plain-forge)**: the agent skills that work with you to write, check and update your durable system knowledge in `.plain` files.
-- **[pyro](https://github.com/plainlang/pyro)**: the *renderer* skill. Your agent regenerates working, tested code from `.plain` files itself, with a few helper scripts in Python. Bundled with `plain-forge`.
-- **[plain-parser](https://github.com/plainlang/plain-parser)**: validates a `.plain` file's structure before it renders. `--skip-plain-parser` leaves it out.
+- **[pyro](https://github.com/plainlang/pyro)**: the *regeneration* skill. Your agent regenerates working, tested code from `.plain` files itself, with a few helper scripts in Python. Bundled with `plain-forge`.
+- **[plain-parser](https://github.com/plainlang/plain-parser)**: validates a `.plain` file's structure before regeneration. `--skip-plain-parser` leaves it out.
 
 Worth adding yourself:
 
@@ -55,15 +55,15 @@ Start your agent in an empty directory and tell it:
 Use forge-plain to start a new ***plain project.
 ```
 
-Describe something you would actually build. The agent works with you to write down durable system knowledge: what the system must do, its contracts and its acceptance tests. It asks one question at a time, including which language to render in, and writes each answer into a `.plain` file as you go, so ambiguities surface in the conversation instead of later in the code. When the healthcheck passes, the agent names the file to render:
+Describe something you would actually build. The agent works with you to write down durable system knowledge: what the system must do, its contracts and its acceptance tests. It asks one question at a time, including which language to regenerate in, and writes each answer into a `.plain` file as you go, so ambiguities surface in the conversation instead of later in the code. When the healthcheck passes, the agent names the file to regenerate:
 
 ```
-/render-spec <file>.plain
+/regenerate-spec <file>.plain
 ```
 
-A render passes only when every test passes, and it works the same on a `.plain` project you already have. The code is yours, in your language, with no dependency on this stack.
+A regeneration passes only when every test passes, and it works the same on a `.plain` project you already have. The code is yours, in your language, with no dependency on this stack.
 
-Every later change goes the same way: describe a feature or report a bug, the agent updates the `.plain` file, then render again. You never patch the code by hand. The full workflow is in the [plain-forge usage guide](https://github.com/plainlang/plain-forge#usage).
+Every later change goes the same way: describe a feature or report a bug, the agent updates the `.plain` file, then regenerate again. You never patch the code by hand. The full workflow is in the [plain-forge usage guide](https://github.com/plainlang/plain-forge#usage).
 
 ## Your .plain files
 
@@ -73,10 +73,10 @@ A `.plain` file is a persistent document that grows with what you and your agent
 
 The structure is light, and it carries semantics, not styling:
 
-- A `:concept:` is a defined term that the file, its imports and the renderer all resolve to the same thing.
+- A `:concept:` is a defined term that the file, its imports and the agent all resolve to the same thing.
 - The section headers, such as `***implementation reqs***` and `***functional specs***`, separate implementation requirements from the behaviour to test.
 - Frontmatter imports pull in shared modules with their own concepts and tests.
-- A bullet under acceptance tests is a test every render must pass.
+- A bullet under acceptance tests is a test every regeneration must pass.
 
 The format is standardized, so it can be checked automatically and shared across a team instead of duplicated. This is what hello-world looks like:
 
@@ -114,4 +114,4 @@ The open source stack is complete on its own. When regenerative software moves i
 
 ## License
 
-MIT. Linked repos carry their own licenses. Code you render from your `.plain` files is yours.
+MIT. Linked repos carry their own licenses. Code you regenerate from your `.plain` files is yours.

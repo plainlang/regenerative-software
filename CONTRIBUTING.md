@@ -32,7 +32,7 @@ A security problem is not an issue: report it privately, as [SECURITY.md](https:
 The regenerative software stack consists of several open-source projects. Report the issue in the repository responsible for the affected component:
 
 - **[plain-forge](https://github.com/plainlang/plain-forge/issues)**: agent skills for writing and maintaining `.plain` files.
-- **[pyro](https://github.com/plainlang/pyro/issues)**: rendering tested code from `.plain` files.
+- **[pyro](https://github.com/plainlang/pyro/issues)**: regenerating tested code from `.plain` files.
 - **[plain-parser](https://github.com/plainlang/plain-parser/issues)**: parsing and validating `.plain` files.
 - **[plyn](https://github.com/plainlang/plyn/issues)**: editor support for `.plain` files.
 
@@ -45,7 +45,7 @@ Open an issue to discuss the problem before submitting a PR. Small documentation
 Using an agent is fine. You're still the author:
 
 - **Start with a real problem.** Fix bugs you've encountered while using the stack, rather than asking an agent to search the source code for potential issues.
-- **Show that it works.** Describe how you verified the fix, e.g. by regenerating the `.plain` file from the issue.
+- **Show that it works.** Describe how you verified the fix, e.g. by regenerating the code from the `.plain` file in the issue.
 - **One problem per PR.** Cleanups and refactors go in separate PRs.
 - **Understand the change.** Be ready to explain what it does and what else it touches.
 - **Link the issue.** Reference the issue your PR addresses and briefly describe what changed.
